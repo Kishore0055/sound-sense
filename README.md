@@ -28,9 +28,9 @@ The dataset contains environmental audio categories including animals, natural s
 
 The AST model was fine-tuned for the 50 ESC-50 sound categories.
 
-**Test accuracy: 92.0%**
+**Test accuracy: 93.5%**
 
-The model achieved 368 correct predictions out of 400 test recordings. This result is based on the ESC-50 test split and does not guarantee the same accuracy on arbitrary real-world recordings.
+The model achieved 374 correct predictions out of 400 test recordings. This result is based on the ESC-50 test split and does not guarantee the same accuracy on arbitrary real-world recordings.
 
 ## Technologies Used
 
@@ -90,4 +90,5 @@ streamlit run app.py
 ---
 
 **Sound Sense — Environmental Sound Classification System**
+
 
