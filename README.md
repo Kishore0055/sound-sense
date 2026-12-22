@@ -1,4 +1,4 @@
-# Sound Sense
+﻿# Sound Sense
 
 **Author:** [Kishore B](https://huggingface.co/kishoreb0055)
 ### Discover the World Through Sound
@@ -53,7 +53,7 @@ The model achieved 368 correct predictions out of 400 test recordings. This resu
 Clone this repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/sound-sense.git
+git clone https://github.com/Kishore0055/sound-sense.git
 cd sound-sense
 ```
 
@@ -85,8 +85,9 @@ streamlit run app.py
 
 ## Project Links
 
-- **GitHub Repository:** https://github.com/YOUR-USERNAME/sound-sense
+- **GitHub Repository:** https://github.com/Kishore0055/sound-sense
 
 ---
 
 **Sound Sense — Environmental Sound Classification System**
+
