@@ -33,7 +33,7 @@ try:
 except Exception:
     MODEL_ID = os.getenv(
         "HF_MODEL_ID",
-        "kishoreb0055/esc50-wildlife-ast",
+        "kishoreb0055/esc50-wildlife-ast-v2",
     )
 
 SAMPLE_RATE = 16000
@@ -2808,4 +2808,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
 
