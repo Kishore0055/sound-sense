@@ -1,4 +1,4 @@
-import base64
+﻿import base64
 import csv
 import html
 import io
@@ -1848,6 +1848,8 @@ def render_prediction_results(result: Dict[str, Any]) -> None:
     display_class = str(result["display_class"])
     raw_class = str(result["predicted_class"])
     confidence = float(result["model_score"])
+    if confidence < 50:
+        st.warning("Not sure about this one. Check the other top predictions below.")
     filename = str(result["filename"])
     duration_sec = float(result["duration_sec"])
     num_segments = int(result["num_segments"])
@@ -2806,3 +2808,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
