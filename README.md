@@ -3,6 +3,8 @@
 **Author:** [Kishore B](https://huggingface.co/kishoreb0055)
 ### Discover the World Through Sound
 
+Live demo: https://sound-sense-4q9zs2glyrzqgemqf8etxq.streamlit.app/
+
 Sound Sense is an AI-powered environmental sound classification web application. It analyzes uploaded audio recordings and predicts the most likely sound category from the 50 classes included in the ESC-50 dataset.
 
 ## Project Overview
@@ -40,6 +42,10 @@ The model achieved 374 correct predictions out of 400 test recordings. This resu
 - Hugging Face Model Hub
 - Streamlit
 - Librosa / audio processing tools
+
+## Screenshots
+
+![Prediction history](assets/prediction-history.png)
 
 ## How to Use
 
