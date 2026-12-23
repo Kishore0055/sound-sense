@@ -1622,7 +1622,7 @@ def render_sidebar(model_id: str, num_classes: int) -> None:
             """
             <div class="sidebar-brand-box">
                 <div class="sidebar-brand-title">Sound Sense</div>
-                <div class="sidebar-brand-sub">Wildlife Sound Intelligence</div>
+                <div class="sidebar-brand-sub">Sound Intelligence</div>
             </div>
             <div class="sidebar-section-label">Workspace Navigation</div>
             """,
@@ -1706,10 +1706,9 @@ def render_dashboard() -> None:
             <div class="hero-overlay"></div>
             <div class="hero-content">
                 <div class="hero-badges-row">
-                    <span class="hero-badge"><span class="hero-badge-accent">●</span> AST Deep Learning</span>
                     <span class="hero-badge"><span class="hero-badge-accent">●</span> ESC-50 Dataset</span>
                 </div>
-                <h1 class="hero-heading">Every Sound Tells a Story of <span>Nature.</span></h1>
+                <h1 class="hero-heading">Every Sound Tells a <span>Story.</span></h1>
                 <p class="hero-description">
                     Explore the world through sound. Discover wildlife and environmental sounds
                     using the power of Artificial Intelligence and Deep Learning.
@@ -2726,14 +2725,14 @@ def render_about() -> None:
             <div class="white-card">
                 <h3 style="color: {PRIMARY_EMERALD}; margin-top: 0;">Project Overview &amp; Objectives</h3>
                 <p style="color: {DARK_TEXT}; line-height: 1.7;">
-                    <strong>Sound Sense</strong> is an academic and applied Deep Learning platform built to classify
+                    <strong>Sound Sense</strong> is an academic and applied Machine Learning and Deep Learning platform built to classify
                     wildlife and everyday environmental sounds from raw audio recordings. Rather than relying on
                     hand-crafted acoustic heuristics, the system applies an Audio Spectrogram Transformer (AST)
                     to learn global time-frequency attention across spectrograms.
                 </p>
                 <p style="color: {DARK_TEXT}; line-height: 1.7; margin-bottom: 0;">
                     Its primary goal is to make environmental acoustic intelligence accessible, transparent,
-                    and verifiable—providing recording-level Top-5 and 50-class rankings, segment-by-segment breakdowns,
+                    and verifiable, providing recording-level Top-5 and 50-class rankings, segment-by-segment breakdowns,
                     actual audio waveforms and spectrograms, and downloadable CSV reports.
                 </p>
             </div>
